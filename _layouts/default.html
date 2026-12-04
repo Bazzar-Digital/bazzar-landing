@@ -3,33 +3,53 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    {% if page.robots %}<meta name="robots" content="{{ page.robots }}" />{% endif %}
+    <meta name="theme-color" content="#0c1b42" />
     <meta name="facebook-domain-verification" content="a0pagn77qzzd1sk38kewdmmxr7p69j" />
     <meta name="facebook-domain-verification" content="sc4vxn9vgxvgvs63s7twh1n3r6dg41" />
     <meta name="facebook-domain-verification" content="4qho3j9mngqbvqksjg2kxvpjw29ogm" />
-    <link rel="stylesheet" href="/assets/css/style.css">
+
+    {% seo %}
+
+    <link rel="icon" href="/favicon.ico" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
-    />
-    <meta name="facebook-domain-verification" content="sc4vxn9vgxvgvs63s7twh1n3r6dg41" />
-
-    <meta property="og:title" content="Bazzar Digital: Estrategias de Marketing que Transforman Negocios" />
-    <meta property="og:description" content="Potencia tu negocio con estrategias de marketing digital personalizadas. En Bazzar Digital ofrecemos soluciones en diseño web, branding, campañas de publicidad y más. ¡Impulsa tu presencia online con nosotros!" />
-    <meta property="og:image" content="/assets/img/logos/logoBazzar.png" />
-    <meta property="og:url" content="https://bazzar.digital" />
-    <meta property="og:type" content="website" />
-    <meta property="og:locale" content="es_US" />
-
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="/assets/css/style.css">
     <link rel="stylesheet" href="/assets/css/youtube.css" />
-    
-    <title>{{ page.title }}</title>
+
+    {% if page.url == "/" %}
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "Bazzar Digital",
+      "description": {{ site.description | jsonify }},
+      "url": "{{ site.url }}",
+      "logo": "{{ site.url }}{{ site.logo }}",
+      "image": "{{ site.url }}{{ site.image }}",
+      "email": "{{ site.data.footer.email }}",
+      "telephone": "{{ site.data.footer.phone_link }}",
+      "foundingDate": "2020",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Valle Dorado",
+        "addressLocality": "Managua",
+        "addressCountry": "NI"
+      },
+      "areaServed": ["Nicaragua", "Estados Unidos", "Centroamérica"],
+      "sameAs": {{ site.social.links | jsonify }}
+    }
+    </script>
+    {% endif %}
   </head>
   <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
     {% include nav.html %}
+    <main id="contenido">
     {{ content }}
+    </main>
     {% include footer.html %}
   <!-- Meta Pixel Code -->
   <script>
@@ -44,7 +64,7 @@
   fbq('init', '1469001993765972');
   fbq('track', 'PageView');
   </script>
-  <noscript><img height="1" width="1" style="display:none"
+  <noscript><img height="1" width="1" style="display:none" alt=""
   src="https://www.facebook.com/tr?id=1469001993765972&ev=PageView&noscript=1"
   /></noscript>
   <!-- End Meta Pixel Code -->
@@ -57,7 +77,7 @@
 
     gtag('config', 'G-9NG7N8WZBQ');
   </script>
-  <script src="//unpkg.com/alpinejs" defer></script>
+  <script src="https://unpkg.com/alpinejs@3/dist/cdn.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-element-bundle.min.js"></script>
   <script src="/assets/js/youtube.js"></script>
   </body>

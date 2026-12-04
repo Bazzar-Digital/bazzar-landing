@@ -1,6 +1,6 @@
 <section id="faq" class="faq">
   <div class="faq__container">
-  <h1 class="faq__title">Preguntas frecuentes sobre Bazzar Digital</h1>
+  <h2 class="faq__title">Preguntas frecuentes sobre Bazzar Digital</h2>
   {% for item in site.data.faq %}
   <details class="faq__details">
     <summary class="faq__summary">{{ item.question }}</summary>
@@ -9,3 +9,16 @@
   {% endfor %}
   </div>
 </section>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [{% for item in site.data.faq %}
+    {
+      "@type": "Question",
+      "name": {{ item.question | jsonify }},
+      "acceptedAnswer": { "@type": "Answer", "text": {{ item.answer | jsonify }} }
+    }{% unless forloop.last %},{% endunless %}{% endfor %}
+  ]
+}
+</script>

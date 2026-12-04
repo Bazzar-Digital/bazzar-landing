@@ -1,0 +1,37 @@
+# Configuración del sitio Bazzar Digital (GitHub Pages + Jekyll)
+title: Bazzar Digital
+tagline: Agencia de marketing digital en Managua, Nicaragua
+description: >-
+  Agencia de marketing digital en Managua, Nicaragua. Estrategia y branding,
+  diseño y desarrollo web, campañas en Meta Ads y Google Ads, producción
+  audiovisual y UX/UI con resultados medibles.
+url: https://www.bazzar.digital
+baseurl: ""
+lang: es
+locale: es_NI
+logo: /assets/img/logos/logoBazzar.png
+image: /assets/img/logos/logoBazzar.png
+
+social:
+  name: Bazzar Digital
+  links:
+    - https://www.facebook.com/bazzar.estudio
+    - https://www.instagram.com/bazzar.digital_/
+    - https://www.linkedin.com/company/bazzar-digital/
+    - https://www.behance.net/Bazzardigital
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/img/logos/logoBazzar.png
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - .vscode
+  - README.md
