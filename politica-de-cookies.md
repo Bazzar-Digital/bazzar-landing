@@ -1,6 +1,7 @@
 ---
 layout: post
-title: Política de Cookies
+title: Política de cookies
+description: Qué cookies y tecnologías de seguimiento usa bazzar.digital y cómo puedes controlarlas.
 ---
 # Política de Cookies
 
@@ -27,7 +28,7 @@ Las cookies publicitarias son colocadas en su ordenador por los anunciantes y lo
 Las cookies analíticas monitorean cómo los usuarios llegaron al Sitio y cómo interactúan y se mueven una vez en el Sitio. Estas cookies nos permiten saber qué funciones del Sitio funcionan mejor y qué funciones del Sitio se pueden mejorar.
 
 ### Nuestras Cookies
-Nuestras cookies son "cookies de origen" y pueden ser permanentes o temporales. Se trata de cookies necesarias, sin las cuales el Sitio no funcionará correctamente ni podrá proporcionar determinadas características y funcionalidades. Algunos de estos pueden deshabilitarse manualmente en su navegador, pero pueden afectar la funcionalidad del Sitio.
+Nuestras cookies son "cookies de origen" y pueden ser permanentes o temporales. Se trata de cookies necesarias, sin las cuales el Sitio no funcionará correctamente ni podrá proporcionar determinadas características y funcionalidades. Algunas de ellas pueden deshabilitarse manualmente en su navegador, pero pueden afectar la funcionalidad del Sitio.
 
 ### Cookies de Personalización
 Las cookies de personalización se utilizan para reconocer a los visitantes habituales del Sitio. Utilizamos estas cookies para registrar su historial de navegación, las páginas que ha visitado y su configuración y preferencias cada vez que visita el Sitio.
@@ -50,11 +51,9 @@ Para obtener más información sobre cómo controlar las cookies, consulte la co
 - [Apple Safari](https://www.apple.com/safari/)
 - [Google Chrome](https://www.google.com/chrome/)
 - [Microsoft Edge](https://www.microsoft.com/edge)
-- [Microsoft Internet Explorer](https://www.microsoft.com/internet-explorer)
 - [Mozilla Firefox](https://www.mozilla.org/firefox/)
 - [Opera](https://www.opera.com/)
 - [Android (Chrome)](https://www.google.com/chrome/)
-- [Blackberry](https://www.blackberry.com/)
 - [iPhone o iPad (Chrome)](https://www.google.com/chrome/)
 - [iPhone o iPad (Safari)](https://www.apple.com/safari/)
 
@@ -62,11 +61,11 @@ Además, puede optar por no recibir algunas cookies de terceros a través de la 
 
 ## Otras Tecnologías de Seguimiento
 
-Además de las cookies, podemos utilizar balizas web, etiquetas de píxeles y otras tecnologías de seguimiento en el Sitio para ayudar a personalizar el Sitio y mejorar su experiencia. Un "faro web" o "etiqueta de píxel" es un objeto o imagen diminuta incrustada en una página web o correo electrónico. Se utilizan para rastrear el número de usuarios que han visitado páginas particulares y visto correos electrónicos, y adquirir otros datos estadísticos. Las balizas web y las etiquetas de píxeles no se pueden rechazar. Sin embargo, puede limitar su uso controlando las cookies que interactúan con ellas.
+Además de las cookies, podemos utilizar balizas web, etiquetas de píxeles y otras tecnologías de seguimiento en el Sitio para ayudar a personalizar el Sitio y mejorar su experiencia. Una "baliza web" o "etiqueta de píxel" es un objeto o imagen diminuta incrustada en una página web o correo electrónico. Se utilizan para rastrear el número de usuarios que han visitado páginas particulares y visto correos electrónicos, y adquirir otros datos estadísticos. Las balizas web y las etiquetas de píxeles no se pueden rechazar. Sin embargo, puede limitar su uso controlando las cookies que interactúan con ellas.
 
 ## Política de Privacidad
 
-Para obtener más información sobre cómo utilizamos la información recopilada por las cookies y otras tecnologías de seguimiento, consulte nuestra [Política de Privacidad](https://bazzar.digital/politica-de-privacidad) publicada en el Sitio. Esta Política de Cookies forma parte de nuestra Política de Privacidad y se incorpora a ella. Al utilizar el Sitio, usted acepta estar sujeto a esta Política de Cookies y a nuestra Política de Privacidad.
+Para obtener más información sobre cómo utilizamos la información recopilada por las cookies y otras tecnologías de seguimiento, consulte nuestra [Política de privacidad](/politica-de-privacidad) publicada en el Sitio. Esta Política de Cookies forma parte de nuestra Política de Privacidad y se incorpora a ella. Al utilizar el Sitio, usted acepta estar sujeto a esta Política de Cookies y a nuestra Política de Privacidad.
 
 Si tiene preguntas o comentarios sobre esta Política de Cookies, póngase en contacto con nosotros en:
 

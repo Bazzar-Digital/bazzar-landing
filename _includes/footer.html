@@ -1,41 +1,39 @@
-<footer class="footer ">
+<footer class="footer">
   <div class="footer__content">
     <div class="footer__section">
-      <img class="footer__logo" src="/assets/img/logos/logoBazzar2.png">
+      <img class="footer__logo" src="/assets/img/logos/logoBazzar2.png" alt="Bazzar Digital" loading="lazy">
       <p class="footer__description">{{ site.data.footer.description }}</p>
-      <!--img class="footer__partners" src="/assets/img/partners.png"-->
     </div>
-    <div class="footer__section">
-      <h1 class="footer__title">Servicios</h1>
+    <nav class="footer__section" aria-label="Servicios">
+      <p class="footer__title">Servicios</p>
       <a class="footer__link" href="/services#creatividad-y-estrategia">Creatividad & Estrategia</a>
       <a class="footer__link" href="/services#desarrollo-web">Desarrollo & Diseño Web</a>
       <a class="footer__link" href="/services#marketing-digital">Marketing Digital & PPC</a>
       <a class="footer__link" href="/services#produccion-audiovisual">Producción Audiovisual</a>
-      <a class="footer__link" href="/services#ux-ui">UX / UI</a>
-
-    </div>
-    <div class="footer__section">
-      <h1 class="footer__title">Conoce Más</h1>
+      <a class="footer__link" href="/services#ux-ui">UX/UI</a>
+    </nav>
+    <nav class="footer__section" aria-label="Conoce más">
+      <p class="footer__title">Conoce más</p>
       <a class="footer__link" href="/about">Quiénes somos</a>
-      <a class="footer__link" href="/politica-de-privacidad">Políticas de privacidad</a>
-      <a class="footer__link" href="/politica-de-cookies">Políticas de cookies</a>
-    </div>
-    <div class="footer__section">
-      <h1 class="footer__title">Contáctanos</h1>
-      <a href="#" class="footer__link"> <img class="footer--icon" src="/assets/img/icons/iconLocation.png"> Valle Dorado Managua, NI</a>
-      <a href="#" class="footer__link"> <img class="footer--icon" src="/assets/img/icons/iconEmail.png"> info@bazzar.digital</a>
-      <a href="#" class="footer__link"> <img class="footer--icon" src="/assets/img/icons/iconPhone.png"> (505) 8116 3634 </a>
+      <a class="footer__link" href="/politica-de-privacidad">Política de privacidad</a>
+      <a class="footer__link" href="/politica-de-cookies">Política de cookies</a>
+    </nav>
+    <address class="footer__section">
+      <p class="footer__title">Contáctanos</p>
+      <a href="https://maps.google.com/?q=Valle+Dorado,+Managua,+Nicaragua" class="footer__link" target="_blank" rel="noopener"><img class="footer--icon" src="/assets/img/icons/iconLocation.png" alt="" aria-hidden="true"> {{ site.data.footer.address }}</a>
+      <a href="mailto:{{ site.data.footer.email }}" class="footer__link"><img class="footer--icon" src="/assets/img/icons/iconEmail.png" alt="" aria-hidden="true"> {{ site.data.footer.email }}</a>
+      <a href="tel:{{ site.data.footer.phone_link }}" class="footer__link"><img class="footer--icon" src="/assets/img/icons/iconPhone.png" alt="" aria-hidden="true"> {{ site.data.footer.phone }}</a>
       <div>
-        <a href="https://www.facebook.com/bazzar.estudio"><img class="footer__icon" src="/assets/img/icons/iconFacebook.png"></a>
-        <a href="https://www.instagram.com/bazzar.digital_/"><img class="footer__icon" src="/assets/img/icons/iconInstagram.png"></a>
-        <a href="https://www.linkedin.com/company/bazzar-digital/"><img class="footer__icon" src="/assets/img/icons/iconLinkedin.png"></a>
-        <a href="https://wa.me/50581163634?text=Estoy%20interesado%20en%20los%20servicios%20de%20Bazzar%20Digital"><img class="footer__icon" src="/assets/img/icons/iconWhatsapp2.png"></a>
+        <a href="https://www.facebook.com/bazzar.estudio" target="_blank" rel="noopener" aria-label="Facebook"><img class="footer__icon" src="/assets/img/icons/iconFacebook.png" alt="Facebook"></a>
+        <a href="https://www.instagram.com/bazzar.digital_/" target="_blank" rel="noopener" aria-label="Instagram"><img class="footer__icon" src="/assets/img/icons/iconInstagram.png" alt="Instagram"></a>
+        <a href="https://www.linkedin.com/company/bazzar-digital/" target="_blank" rel="noopener" aria-label="LinkedIn"><img class="footer__icon" src="/assets/img/icons/iconLinkedin.png" alt="LinkedIn"></a>
+        <a href="https://wa.me/50581163634?text=Estoy%20interesado%20en%20los%20servicios%20de%20Bazzar%20Digital" target="_blank" rel="noopener" aria-label="WhatsApp"><img class="footer__icon" src="/assets/img/icons/iconWhatsapp2.png" alt="WhatsApp"></a>
       </div>
-    </div>
+    </address>
   </div>
   <hr>
   <div class="footer__copy">
-    <p>{{ site.data.footer.copyright }}</p>
+    <p>© {{ site.time | date: "%Y" }} {{ site.data.footer.company }}. Todos los derechos reservados.</p>
     <a class="footer__cookies" href="/politica-de-cookies">Cookies</a>
   </div>
 </footer>

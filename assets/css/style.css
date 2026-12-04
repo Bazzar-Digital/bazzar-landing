@@ -1189,3 +1189,95 @@ input:checked + .switch__slider:before {
     padding: 20px;
   }
 }
+/* =========================================================
+   Ajustes 2026-12: accesibilidad, legibilidad y jerarquía
+   (los encabezados cambiaron de etiqueta por SEO; aquí se
+   fija su tamaño para conservar el diseño)
+   ========================================================= */
+
+html { scroll-behavior: smooth; }
+body { color: #0c1b42; -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { text-wrap: balance; }
+p { text-wrap: pretty; }
+address { font-style: normal; }
+[id] { scroll-margin-top: 80px; }
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  overflow: hidden; clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+.skip-link {
+  position: absolute; left: 12px; top: -48px; z-index: 10;
+  background: #1d43a2; color: #fff; padding: 10px 16px;
+  border-radius: 8px; text-decoration: none;
+}
+.skip-link:focus { top: 12px; }
+
+a:focus-visible, button:focus-visible, summary:focus-visible {
+  outline: 3px solid #24c8ff;
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* Tamaños fijados tras el cambio h1 -> h2/h3/p */
+.resume__title, .faq__title, .card__title { font-size: 2rem; font-weight: 700; }
+.footer__title { font-weight: 700; margin-bottom: 8px; }
+.service-third__title, .service-fourth__title, .service-sixth__title,
+.service-eighth__title { line-height: 1.25; }
+.service-third__title { font-weight: 700; }
+.service-sixth__title { font-weight: 800; }
+.service-eighth__title { font-weight: 700; }
+.service-eighth__title--second { font-weight: 200; }
+.service-fourth__title { font-weight: 300; }
+.error-404__subtitle { font-weight: 700; margin-bottom: 24px; }
+
+/* Tarjetas de servicios de la portada: ahora son enlaces */
+.resume__card { display: block; color: inherit; text-decoration: none; }
+
+/* Botones: transición y estado activo */
+.hero__action, .resume__cta, .service-card__button, .service-third__button, .nav__whatsapp {
+  transition: box-shadow .2s ease, transform .2s ease, background-color .2s ease;
+}
+.hero__action:hover, .resume__cta:hover, .service-card__button:hover { transform: translateY(-2px); }
+.hero__action:active, .resume__cta:active, .service-card__button:active { transform: translateY(0); }
+
+/* Testimonios: tipografía y altura flexible */
+.testimonial__slider { height: auto; padding-bottom: 40px; }
+.testimonial__item { height: auto; min-height: 320px; max-width: 100%; }
+.testimonial__client { font-size: 1.5rem; font-weight: 700; line-height: 1.2; }
+.testimonial__role { font-size: .85rem; opacity: .8; }
+.testimonial__message { line-height: 1.6; }
+
+/* FAQ: color de marca y tamaño más cómodo */
+.faq__summary { color: #0c1b42; font-size: 1.25rem; line-height: 1.4; }
+.faq__summary:hover { color: #1d43a2; }
+.faq__content { line-height: 1.6; }
+.faq__details[open] { box-shadow: 0 4px 16px rgba(12, 27, 66, .08); }
+
+/* Página de servicios: textos demasiado pequeños (0.75–0.8rem) */
+.service-card__text, .service-card2, .service-description__item,
+.service-seventh__content, .service-eighth__content { font-size: .95rem; line-height: 1.6; }
+.lists__item { line-height: 1.6; }
+
+/* Footer */
+.footer__link:hover { color: #9fb6ff; }
+.footer__description { line-height: 1.6; }
+
+@media only screen and (max-width: 900px) {
+  .resume__title, .faq__title, .card__title { font-size: 1.6rem; }
+  .faq__summary { font-size: 1.05rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}
+
+/* Evita que el menú móvil se vea abierto mientras carga Alpine */
+[x-cloak] { display: none !important; }
+/* Servicios: más legibilidad en listas y textos secundarios */
+.service-second__text { font-size: .95rem; line-height: 1.6; }
+.lists__item:not(.lists__item--expanded) { font-size: .9rem; }
+.service-second__steps { color: #0c1b42; }

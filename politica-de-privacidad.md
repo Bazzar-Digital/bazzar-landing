@@ -1,6 +1,7 @@
 ---
 layout: post
-title: Política de Privacidad
+title: Política de privacidad
+description: Cómo Bazzar Digital recopila, usa y protege tu información personal al visitar bazzar.digital.
 ---
 # Política de privacidad
 **Última actualización:** 03 de octubre de 2024
@@ -9,7 +10,7 @@ Gracias por elegir formar parte de nuestra comunidad en Bazzar Digital ("empresa
 
 Cuando visita nuestro sitio web [bazzar.digital](https://bazzar.digital) ("Sitio") y utiliza nuestros servicios, nos confía su información personal. Nos tomamos muy en serio su privacidad. En este aviso de privacidad, describimos nuestra política de privacidad. Buscamos explicarle de la manera más clara posible qué información recopilamos, cómo la usamos y qué derechos tiene en relación con ella. Esperamos que se tome un tiempo para leerlo detenidamente, ya que es importante. Si hay algún término en esta política de privacidad con el que no esté de acuerdo, deje de usar nuestro sitio y nuestros servicios.
 
-Esta política de privacidad se aplica a toda la información recopilada a través de nuestros sitios web (como bazzar.digital, nuestra página de Facebook, nuestro perfil de LinkedIn, nuestra página de Twitter, nuestro perfil de Instagram y/o cualquier servicio relacionado, ventas, marketing o eventos (nos referimos a ellos colectivamente en esta política de privacidad como los "Sitios").
+Esta política de privacidad se aplica a toda la información recopilada a través de nuestros sitios web (como bazzar.digital, nuestra página de Facebook, nuestro perfil de LinkedIn, nuestro perfil de X (antes Twitter) y nuestro perfil de Instagram) y/o de cualquier servicio, venta, acción de marketing o evento relacionado (nos referimos a ellos colectivamente en esta política de privacidad como los "Sitios").
 
 Lea atentamente esta política de privacidad, ya que le ayudará a tomar decisiones informadas sobre cómo compartir su información personal con nosotros.
 
@@ -58,7 +59,7 @@ Al igual que muchas empresas, también recopilamos información a través de coo
 **En resumen:** Podemos recopilar datos limitados de bases de datos públicas, socios de marketing, plataformas de redes sociales y otras fuentes externas.
 
 Podemos obtener información sobre usted de otras fuentes, como bases de datos públicas, socios de marketing conjunto, plataformas de redes sociales (como Facebook), así como de otros terceros. Ejemplos de la información que recibimos de otras fuentes incluyen: 
-información de perfil de redes sociales (su nombre, sexo, fecha de nacimiento, correo electrónico, ciudad, estado y país actuales, números de identificación de usuario para sus contactos, URL de la foto de perfil y cualquier otra información que elija hacer pública); Oportunidades de marketing y resultados de búsqueda y enlaces, incluidos los listados pagados (como enlaces patrocinados).
+información de perfil de redes sociales (su nombre, sexo, fecha de nacimiento, correo electrónico, ciudad, estado y país actuales, números de identificación de usuario para sus contactos, URL de la foto de perfil y cualquier otra información que elija hacer pública); oportunidades de marketing y resultados de búsqueda y enlaces, incluidos los listados pagados (como enlaces patrocinados).
 
 ## ¿CÓMO UTILIZAMOS SU INFORMACIÓN?
 
@@ -83,7 +84,7 @@ Podemos utilizar su información para cumplir y gestionar pedidos, pagos, devolu
 Publicamos testimonios que pueden contener información personal. Antes de hacerlo, obtendremos su consentimiento. Si desea actualizar o eliminar su testimonio, contacte con nosotros a info@bazzar.digital.
 
 **Ofrecerle publicidad dirigida con fines comerciales.**  
-Podemos utilizar su información para desarrollar y mostrar contenido y publicidad adaptados a sus intereses. Para más información, consulte nuestra [Política de Cookies].
+Podemos utilizar su información para desarrollar y mostrar contenido y publicidad adaptados a sus intereses. Para más información, consulte nuestra [Política de cookies](/politica-de-cookies).
 
 **Administrar sorteos y concursos de premios con fines comerciales y/o su consentimiento.**  
 Podemos usar su información para administrar sorteos y concursos.
@@ -117,7 +118,7 @@ Solo compartimos información con su consentimiento, para cumplir con las leyes,
 ### ¿Utilizamos cookies y otras tecnologías de seguimiento?
 
 **En resumen:**  
-Podemos utilizar cookies y otras tecnologías de seguimiento para recopilar y almacenar su información. Para más detalles, consulte nuestra [Política de Cookies].
+Podemos utilizar cookies y otras tecnologías de seguimiento para recopilar y almacenar su información. Para más detalles, consulte nuestra [Política de cookies](/politica-de-cookies).
 
 ---
 
@@ -163,13 +164,13 @@ No solicitamos a sabiendas datos de niños menores de 18 años ni comercializamo
 
 **En resumen:** Puede revisar, cambiar o cancelar su cuenta en cualquier momento.
 
-En algunas regiones (como el Espacio Económico Europeo), tiene ciertos derechos en virtud de las leyes de protección de datos aplicables. Estos pueden incluir el derecho (i) a solicitar acceso y obtener una copia de su información personal, (ii) a solicitar la rectificación o eliminación; (iii) restringir el procesamiento de su información personal; y (iv) en su caso, a la portabilidad de los datos. En determinadas circunstancias, también puede tener derecho a oponerse al tratamiento de su información personal. Para realizar dicha solicitud, utilice los datos de contacto que se proporcionan a continuación. Consideraremos y actuaremos sobre cualquier solicitud de acuerdo con las leyes de protección de datos aplicables.
+En algunas regiones (como el Espacio Económico Europeo), tiene ciertos derechos en virtud de las leyes de protección de datos aplicables. Estos pueden incluir el derecho (i) a solicitar acceso y obtener una copia de su información personal, (ii) a solicitar la rectificación o eliminación de sus datos; (iii) a restringir el procesamiento de su información personal; y (iv) en su caso, a la portabilidad de los datos. En determinadas circunstancias, también puede tener derecho a oponerse al tratamiento de su información personal. Para realizar dicha solicitud, utilice los datos de contacto que se proporcionan a continuación. Consideraremos y actuaremos sobre cualquier solicitud de acuerdo con las leyes de protección de datos aplicables.
 
 Si nos basamos en su consentimiento para procesar su información personal, tiene derecho a retirar su consentimiento en cualquier momento. Sin embargo, tenga en cuenta que esto no afectará a la legalidad del tratamiento antes de su retirada.  
 Si reside en el Espacio Económico Europeo y cree que estamos procesando ilegalmente su información personal, también tiene derecho a presentar una queja ante la autoridad supervisora de protección de datos local.
 
 **Optar por no recibir marketing por correo electrónico:**  
-Puede darse de baja de nuestra lista de correo electrónico de marketing en cualquier momento haciendo clic en el enlace para darse de baja en los correos electrónicos que enviamos o poniéndose en contacto con nosotros utilizando los datos que se proporcionan a continuación. A continuación, se le eliminará de la lista de correo electrónico de marketing, sin embargo, seguiremos teniendo que enviarle correos electrónicos relacionados con el servicio que sean necesarios para la administración y el uso de su cuenta. También puede optar por no participar de la siguiente manera:
+Puede darse de baja de nuestra lista de correo electrónico de marketing en cualquier momento haciendo clic en el enlace para darse de baja en los correos electrónicos que enviamos o poniéndose en contacto con nosotros utilizando los datos que se proporcionan a continuación. Luego lo eliminaremos de la lista de correo electrónico de marketing; sin embargo, seguiremos teniendo que enviarle correos electrónicos relacionados con el servicio que sean necesarios para la administración y el uso de su cuenta. También puede optar por no participar de la siguiente manera:
 - Anotar sus preferencias en el momento en que registra su cuenta en los Sitios.
 - Iniciar sesión en la configuración de su cuenta y actualizar sus preferencias.
 - Ponerse en contacto con nosotros utilizando la información de contacto que se proporciona a continuación.
@@ -186,8 +187,8 @@ Es posible que actualicemos esta política de privacidad de vez en cuando. La ve
 
 ### ¿CÓMO PUEDE PONERSE EN CONTACTO CON NOSOTROS EN RELACIÓN CON ESTA POLÍTICA?
 
-Si tiene preguntas o comentarios sobre esta política, envíe un correo electrónico a Jorge Alvarado a **jorge@bazzar.digtal** o por correo postal a:
+Si tiene preguntas o comentarios sobre esta política, envíe un correo electrónico a Jorge Alvarado a **jorge@bazzar.digital** o por correo postal a:
 
 **Jorge Alvarado**  
-Growth Partner   
+Growth Partner  
 Managua, Nicaragua
